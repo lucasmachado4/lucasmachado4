@@ -1,54 +1,90 @@
-### Hey!    
-### Me chamo Lucas Machado 👋
-
-🌱 Atualmente, estou focado em me tornar um Desenvolvedor FullStack, aprofundando meu conhecimento nas seguintes tecnologias:  🌱
-
-- **Git**
-- **Html**
-- **Css**
-- **JavaScript** 
-- **MySQL**
-- **NodeJS**  
-
-## ⚙️ &nbsp;Análises do GitHub 
-<p align="left">
-<img width="530em" src="https://github-readme-stats.vercel.app/api?username=lsmachado4&show_icons=true&theme=vision-friendly-dark" alt="lucasmachado's stats"/>
-<img width="530em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lsmachado4&layout=compact&theme=vision-friendly-dark" alt="lucasmachado's most languages"/>
-</p>
-
-<br><br>
-
-## 🛠 &nbsp;Linguagens e Ferramentas
-
-![JavaScript](https://img.shields.io/badge/-JavaScript-05122A?style=flat&logo=javascript)&nbsp;
-![Node.js](https://img.shields.io/badge/-Node.js-05122A?style=flat&logo=node.js)&nbsp;
-![HTML](https://img.shields.io/badge/-HTML-05122A?style=flat&logo=HTML5)&nbsp;
-![CSS](https://img.shields.io/badge/-CSS-05122A?style=flat&logo=CSS3&logoColor=1572B6)&nbsp;
-![BootStrap](https://img.shields.io/badge/-BootStrap-05122A?style=flat&logo=BootStrap&logoColor=1572B6)&nbsp;
-![Express.js](https://img.shields.io/badge/-Express-05122A?style=flat&logo=express&logoColor=007ACC)&nbsp;
-![Git](https://img.shields.io/badge/-Git-05122A?style=flat&logo=git)&nbsp;
-![GitHub](https://img.shields.io/badge/-GitHub-05122A?style=flat&logo=github)&nbsp;
-![Markdown](https://img.shields.io/badge/-Markdown-05122A?style=flat&logo=markdown)&nbsp;
-![Visual Studio Code](https://img.shields.io/badge/-Visual%20Studio%20Code-05122A?style=flat&logo=visual-studio-code&logoColor=007ACC)&nbsp;
-
-<br><br>
-    
+ <h1 align="center">Hey! 👋 Me chamo Lucas Machado</h1>
  
-## 👨🏽‍🦲 &nbsp;Se conecte comigo
-
-<p align="left" style="background:yellow">
-<a href="https://linkedin.com/in/lucassmachadodev/" target="_blank">
-  <img align="center" src="https://img.shields.io/badge/-lucasmachado-05122A?style=flat&logo=linkedin" alt="linkedin"/>
-</a>
-
-
-
+<p align="center">
+  <b>Desenvolvedor Backend</b> · Python · APIs · Eterno aprendiz 🌱<br>
+  📍 Bahia, Brasil
 </p>
+ 
+<p align="center">
+  <a href="https://www.linkedin.com/in/lucassmachadodev/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <!-- <a href="https://lucasmachado-portifolio-dev.surge.sh/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfólio"></a>
+</p> --> 
+ 
+---
+ 
+## 🧑‍💻 Sobre mim
+ 
+- 🐍 Backend com **Python**, **FastAPI** e **Django**
+- ⚛️ Também construo interfaces com **JavaScript** e **React**
+- 🚀 Evoluindo para **Backend Pleno**: arquitetura, segurança, visão de negócio e engenharia de IA
+- 📚 Estudando em público: o que eu aprendo vira repositório aqui
+ 
+## 🌱 Foco atual
+ 
+| Área | O que estou aprofundando |
+|------|--------------------------|
+| 🏗️ Arquitetura | Design de APIs, camadas, padrões e decisões de trade-off |
+| 🔐 Segurança | Autenticação, autorização e boas práticas em APIs |
+| 💼 Negócio | Entender o problema antes de escrever código |
+| 🤖 Engenharia de IA | Integração de LLMs, agentes e automações em backends |
+ 
+## 🛠️ Linguagens e Ferramentas
+ 
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![qwen3:8b](https://img.shields.io/badge/qwen3%3A8b-615CED?style=for-the-badge&logo=ollama&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
- ![Snake animation](https://github.com/lsmachado4/lsmachado4/blob/output/github-contribution-grid-snake.svg)
-
-
-<div align="center">
-<p><h6>Créditos: <a href="https://github.com/maykbrito">Maik Brito</a> e <a href="https://github.com/rafaballerini">Rafaella Ballerini</a></p>
-</div>
+ 
+## 📌 Projetos em destaque
+ - TBD
+<!-- - 🍔 [**ada-food**](https://github.com/lucasmachado4/ada-food): JavaScript -->
   
+ 
+## 🕰️ Histórico de contribuições (conta anterior)
+ 
+Perdi o acesso à minha conta anterior, [**@lsmachado4**](https://github.com/lsmachado4), e recomecei aqui. Mas a estrada que já percorri continua pública:
+ 
+| Ano | Contribuições | |
+|-----|---------------|---|
+| 2024 | **189** | [ver no perfil antigo](https://github.com/lsmachado4?tab=overview&from=2024-12-01&to=2024-12-31) |
+| 2025 | **155** | [ver no perfil antigo](https://github.com/lsmachado4?tab=overview&from=2025-12-01&to=2025-12-31) |
+ 
+<p align="center">
+  <a href="https://github.com/lsmachado4">
+    <img src="assets/contribuicoes-2024.png" alt="189 contribuições em 2024 (conta lsmachado4)" width="48%" />
+  </a>
+  <a href="https://github.com/lsmachado4">
+    <img src="assets/contribuicoes-2025.png" alt="155 contribuições em 2025 (conta lsmachado4)" width="48%" />
+  </a>
+</p>
+ 
+Repositórios da conta anterior: [ShowMusic](https://github.com/lsmachado4/ShowMusic) · [LandingPage-XMen](https://github.com/lsmachado4/LandingPage-XMen) · [Portfolio](https://github.com/lsmachado4/Portfolio) · [Desafio-Trilhas-Desenvolve2023](https://github.com/lsmachado4/Desafio-Trilhas-Desenvolve2023)
+ 
+## ⚙️ Análises do GitHub
+ 
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=lucasmachado4&show_icons=true&theme=github_dark&hide_border=true&count_private=true&include_all_commits=true" alt="Stats de lucasmachado4" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lucasmachado4&layout=compact&theme=github_dark&hide_border=true" alt="Linguagens mais usadas" />
+</p>
+ 
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=lucasmachado4&theme=github-dark-blue&hide_border=true" alt="Streak de contribuições" />
+</p>
+ 
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=lucasmachado4&theme=github_dark" alt="Resumo do perfil" />
+</p>
+ 
+---
+ 
+<p align="center">
+  <sub>Eterno aprendiz 🌱 · Feito com Markdown e café</sub>
+</p>
