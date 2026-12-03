@@ -56,10 +56,12 @@ Perdi o acesso à minha conta anterior, [**@lsmachado4**](https://github.com/lsm
 |-----|---------------|---|
 | 2024 | **189** | [ver no perfil antigo](https://github.com/lsmachado4?tab=overview&from=2024-12-01&to=2024-12-31) |
 | 2025 | **155** | [ver no perfil antigo](https://github.com/lsmachado4?tab=overview&from=2025-12-01&to=2025-12-31) |
+
  
+
 <p align="center">
   <a href="https://github.com/lsmachado4">
-    <img src="assets/contribuicoes-2024.png" alt="189 contribuições em 2024 (conta lsmachado4)" width="48%" />
+    <img width="610" height="172" alt="image" src="https://github.com/user-attachments/assets/3e02e4fc-95b3-46af-b4fb-bf21d266aa4e" />
   </a>
   <a href="https://github.com/lsmachado4">
     <img src="assets/contribuicoes-2025.png" alt="155 contribuições em 2025 (conta lsmachado4)" width="48%" />
