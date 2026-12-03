@@ -51,7 +51,8 @@
 ## 🕰️ Histórico de contribuições (conta anterior)
  
 Perdi o acesso à minha conta anterior, [**@lsmachado4**](https://github.com/lsmachado4), e recomecei aqui. Mas a estrada que já percorri continua pública:
- 
+
+
 | Ano | Contribuições | |
 |-----|---------------|---|
 | 2024 | **189** | [ver no perfil antigo](https://github.com/lsmachado4?tab=overview&from=2024-12-01&to=2024-12-31) |
@@ -64,7 +65,7 @@ Perdi o acesso à minha conta anterior, [**@lsmachado4**](https://github.com/lsm
     <img width="610" height="172" alt="image" src="https://github.com/user-attachments/assets/3e02e4fc-95b3-46af-b4fb-bf21d266aa4e" />
   </a>
   <a href="https://github.com/lsmachado4">
-    <img src="assets/contribuicoes-2025.png" alt="155 contribuições em 2025 (conta lsmachado4)" width="48%" />
+   <img width="590" height="170" alt="image" src="https://github.com/user-attachments/assets/7838dec3-5031-467d-82c8-5279df92345b" />
   </a>
 </p>
  
